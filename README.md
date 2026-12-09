@@ -1,3 +1,7 @@
+# Current manuscript analysis
+
+The package for the current manuscript is [Silicon_Multicast_Supplementary_Revised.zip](Silicon_Multicast_Supplementary_Revised.zip). Extract it and follow its README to regenerate the numerical outputs and nine figures from the pinned public measurements. Its manuscript tables contain values reported from those outputs. The scripts and documentation below describe the separate independent reconstruction and its selected checks.
+
 # Obtaining the measurement data
 
 The raw measurement archives are publicly available in the earlier Zenodo record https://doi.org/10.5281/zenodo.24637504. Download `Silicon_Multicast_Reproducibility.zip` from that record. Extract the two ZIP files in `Silicon_Multicast/data/raw/` to `data/raw/` inside this package. Do not unpack the two measurement ZIPs. Then follow the reproduction instructions below; `reproduce.py` verifies their SHA-256 hashes. The compact standalone reconstruction archive also includes the raw data.
